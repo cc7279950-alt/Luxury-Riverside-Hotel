@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cc7279950-alt.github.io/Luxury-Riverside-Hotel/sitemap.xml
